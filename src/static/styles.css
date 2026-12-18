@@ -664,3 +664,20 @@ footer {
 #logout-button:hover {
   background-color: rgba(255, 255, 255, 0.3);
 }
+
+.announcement-banner {
+  background-color: #fff3cd;
+  color: #856404;
+  text-align: center;
+  padding: 12px 20px;
+  font-size: 1.1em;
+  font-weight: bold;
+}
+
+
+
+
+
+
+
+
